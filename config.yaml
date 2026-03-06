@@ -1,0 +1,1 @@
+driver: redis  # kafka | rabbitmq | nats | nats-jetstream | redis | redis-streams
