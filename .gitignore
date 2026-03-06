@@ -1,0 +1,43 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+broker-kit
+
+# Build
+/bin/
+/dist/
+
+# Go
+go.sum
+vendor/
+
+# IDE
+.kiro/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yaml
+
+# Benchmark results
+bench-results/
+*.json
+
+# Env
+.env
+.env.local
+
+
+# docs
+/docs
+/tmp/
