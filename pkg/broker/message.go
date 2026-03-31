@@ -12,7 +12,7 @@ type Message struct {
 	Topic     string
 	Body      []byte
 	Headers   map[string]string
-	Metadata  map[string]any // broker-specific: offset, partition, delivery tag...
+	Metadata  map[string]string // broker-specific: offset, partition, delivery tag...
 	Timestamp time.Time
 }
 
